@@ -1,2 +1,3 @@
 Welcome to the html_projekt wiki!
-# YOLO
+# Raskused
+Konstantin : seni raskuseid pole veel esinenud
