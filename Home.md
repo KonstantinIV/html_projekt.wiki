@@ -7,7 +7,7 @@ Suvaline näide veebis: [Graylog](https://www.graylog.org/)
 
 
 ## Kes on tiimiliikmed?
-Konstantin Maier
+Konstantin Maier, 
 Hain Luud
 
 
