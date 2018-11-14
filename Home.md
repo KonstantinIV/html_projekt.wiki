@@ -28,5 +28,4 @@ Kogunisti koosneb kolmest lehest:
 
 
 ## Millised raskused esinesid? Mida õppisite?
-Konstantin : seni raskuseid pole veel esinenud
-![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
+Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
