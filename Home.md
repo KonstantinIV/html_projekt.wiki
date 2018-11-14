@@ -1,18 +1,18 @@
 Welcome to the html_projekt wiki!
 
-# Mida veebileht tutvustab või mis on selle lehe eesmärk?
+## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Lehe eesmärk on tutvustada programmeerimise aines loodud projekti/tööriist, selle tööd ja selle tegijaid.
 
 Suvaline näide veebis: [Graylog](https://www.graylog.org/) 
 
 
-#Kes on tiimiliikmed?
+## Kes on tiimiliikmed?
 Konstantin Maier
 Hain Luud
 
 
 
-#Milline on tiimisisene tööjaotus?
+## Milline on tiimisisene tööjaotus?
 Töö jagada osadeks vastavalt tavalise veebilehe osade järgi:
 1. Heading(navigatsiooni riba jne.)
 2. Content ehk sisu
@@ -27,7 +27,6 @@ Kogunisti koosneb kolmest lehest:
      Näitab projekti tööd.
 
 
-
-
-#Millised raskused esinesid? Mida õppisite?
+## Millised raskused esinesid? Mida õppisite?
 Konstantin : seni raskuseid pole veel esinenud
+
