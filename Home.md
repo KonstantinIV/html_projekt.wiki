@@ -1,6 +1,6 @@
 Welcome to the html_projekt wiki!
 
-#Mida veebileht tutvustab või mis on selle lehe eesmärk?
+# Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Lehe eesmärk on tutvustada programmeerimise aines loodud projekti/tööriist, selle tööd ja selle tegijaid.
 
 Suvaline näide veebis: [Graylog](https://www.graylog.org/) 
