@@ -28,4 +28,4 @@ Kogunisti koosneb kolmest lehest:
 
 ## Millised raskused esinesid? Mida õppisite?
 Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
-Hain: Sama mis temal. Lisaks on Git ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjZ5LmnitjeAhXRp4sKHcPhD6IQjRx6BAgBEAU&url=https%3A%2F%2Fxkcd.com%2F1597%2F&psig=AOvVaw1EdmKodJeoImaFpG5ru3id&ust=1542428968304466)
+Hain: Sama mis temal. Lisaks on Git ![](https://imgs.xkcd.com/comics/git.png)
