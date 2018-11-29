@@ -31,3 +31,31 @@ Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
 
 Hain: Sama mis temal. Lisaks on olnud probleeme ja palju segadust Git-iga 
 ![](https://imgs.xkcd.com/comics/git.png)
+
+## Millised raskused esinesid? Mida õppisite? VOL2 
+🌈 Probleem: 
+Integreerida püütoni projekt(Üldine teema: WEBSCRAPING, Põhimõte: Võtab moodle hinnete andmed ja näitab matplotlib graafikuna)
+
+🌈 Lahendus: 
+Luua püütoni projektis EXE tüüpi fail, mida oleks võimalik käivitada kooliserveri süsteemis.
+
+🌈 Tõrked, probleemid, raskused:
+1 loodud fail .exe lõpuga ei saa käivitada, sest tegu on linux süsteemiga ----lahendus-----> luua bin fail
+
+2 loodud bin fail ei saa käivitada, sest fail oli loodud 64 bit süsteemis aga kooliserver on 32 bit süsteem. Ehk 64 bit faile ei saa käivitada 32 bit süsteemis ----lahendus-----> Luua 32 bit fail
+
+3. loodud 32 bit bin fail ei saa käivitada, kuna kooliserveril on vana GLIBC teek madala versiooniga  
+----Lahendus---> Luua 32 bit fail linux süsteemis, kus on GLIBC versioon 2.13
+
+4 Loodud fail on nüüd võimalik käivitada enda kasutjanime all kooliserveris, mis loob siis vastava graafiku png failina. Kuid faili ei saa käivitada PHP skripti kaudu, kuna siis käivitatakse loodud 32 bin fail APACHE kasutajana, millel puuduvad õigused seoses failide loomisega kasutaja kaustas. Ehk apache kasutajal on keelatud luua faile näiteks maier kasutaja kaustas.
+----Lahendus---> Kahjuks hit rockbottom, tavaline kooliserveri kasutjal ei ole õigusi anda faili õigusi teistele kasutajatele. Apache kasutajal on samuti õigused paika pandud, mis saab siis ainult muuta root/admin. 
+*****************Cries in defeat**********************
+🌈 Saadud wisdom:
+Konstantin:
+1. Mida peaks tegema enne exe failide loomist linux masinate jaoks
+2. Tuletasin meelde veits linuxi kasutamist
+
+
+
+
+ 
