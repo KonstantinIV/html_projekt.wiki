@@ -49,7 +49,7 @@ Luua püütoni projektis EXE tüüpi fail, mida oleks võimalik käivitada kooli
 
 4 Loodud fail on nüüd võimalik käivitada enda kasutjanime all kooliserveris, mis loob siis vastava graafiku png failina. Kuid faili ei saa käivitada PHP skripti kaudu, kuna siis käivitatakse loodud 32 bin fail APACHE kasutajana, millel puuduvad õigused seoses failide loomisega kasutaja kaustas. Ehk apache kasutajal on keelatud luua faile näiteks maier kasutaja kaustas.
 ----Lahendus---> Kahjuks hit rockbottom, tavaline kooliserveri kasutjal ei ole õigusi anda faili õigusi teistele kasutajatele. Apache kasutajal on samuti õigused paika pandud, mis saab siis ainult muuta root/admin. 
-*****************Cries in defeat**********************
+´====*Cries in defeat*====
 🌈 Saadud wisdom:
 Konstantin:
 1. Mida peaks tegema enne exe failide loomist linux masinate jaoks
