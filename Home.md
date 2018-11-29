@@ -1,5 +1,5 @@
 Welcome to the html_projekt wiki!
-
+# [http://kodu.ut.ee/~maier/pealeht.html](http://kodu.ut.ee/~maier/pealeht.html)
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Lehe eesmärk on tutvustada programmeerimise aines loodud projekti/tööriist, selle tööd ja selle tegijaid.
 
