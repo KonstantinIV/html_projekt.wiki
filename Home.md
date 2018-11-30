@@ -48,8 +48,8 @@ Luua püütoni projektis EXE tüüpi fail, mida oleks võimalik käivitada kooli
 3. loodud 32 bit bin fail ei saa käivitada, kuna kooliserveril on vana GLIBC teek madala versiooniga  
 ----Lahendus---> Luua 32 bit fail linux süsteemis, kus on GLIBC versioon 2.13
 
-4 Loodud fail on nüüd võimalik käivitada enda kasutjanime all kooliserveris, mis loob siis vastava graafiku png failina. Kuid faili ei saa käivitada PHP skripti kaudu, kuna siis käivitatakse loodud 32 bin fail APACHE kasutajana, millel puuduvad õigused seoses failide loomisega kasutaja kaustas. Ehk apache kasutajal on keelatud luua faile näiteks maier kasutaja kaustas.
-----Lahendus---> Kahjuks hit rockbottom, tavaline kooliserveri kasutjal ei ole õigusi anda faili õigusi teistele kasutajatele. Apache kasutajal on samuti õigused paika pandud, mis saab siis ainult muuta root/admin. 
+4 Loodud fail on nüüd võimalik käivitada enda kasutjanime all kooliserveris, mis loob siis vastava graafiku png failina. Kuid faili ei saa käivitada PHP skripti kaudu, kuna siis käivitatakse loodud 32 bit bin fail APACHE kasutajana, millel puuduvad õigused seoses failide loomisega kasutaja kaustas. Ehk apache kasutajal on keelatud luua faile näiteks maier kasutaja kaustas.
+----Lahendus---> Kahjuks hit rockbottom, tavaline kooliserveri kasutjal ei ole õigusi anda faili õigusi teistele kasutajatele. Apache kasutajal on samuti õigused paika pandud, mis saab siis ainult muuta root/admin. Ühe TÜ sys adminiga rääkimine ei andnud ka soovitud lahendust.
 
 ´====*Cries in defeat*====
 
@@ -59,6 +59,12 @@ Konstantin:
 1. Mida peaks tegema enne exe failide loomist linux masinate jaoks
 2. Tuletasin meelde veits linuxi kasutamist
 
+Hain:
+1. Linux OP süsteemide install
+2. Linuxitele Pythoni kõrgema versiooni paigaldamine, kui see OP süsteem algupärast toetab.
+3. Praktika Terminali ja PuTTY kasutuses
+3. Pythoni koodi convertimine nii .exe kui ka .bin failiks. 
+4. Algupärane HTML ja CSS
 
 
 
