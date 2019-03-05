@@ -13,10 +13,10 @@ Hain Luud
 ## Millised raskused esinesid? Mida õppisite?
 Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
 
-Hain: Sama mis temal. Lisaks on olnud probleeme ja palju segadust Git-iga 
+Hain: Sama  mis Konstantinil. Lisaks veel: 
 ![](https://imgs.xkcd.com/comics/git.png)
 
-Lisaks veel lõputu peavalu koduse LAMP serveri koos vajaliku tarjvaraga üles seadmisega, Port-Forwarding paika panemisega, Javascripti värskendamisega, et see viitaks uuele loodud failile. 
+lõputu peavalu koduse LAMP serveri koos vajaliku tarjvaraga üles seadmisega, Port-Forwarding paika panemisega, Javascripti värskendamisega, et see viitaks uuele loodud failile. 
 
 ## Millised raskused esinesid? Mida õppisite? (esialgse projekti jooksul, kuni 7 detsember 2018) 
 🌈 Probleem: 
