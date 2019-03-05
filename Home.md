@@ -13,7 +13,8 @@ Hain Luud
 ## Millised raskused esinesid? Mida õppisite?
 Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
 
-Hain: Sama  mis Konstantinil. Lisaks veel: 
+Hain: Sama  mis Konstantinil. Lisaks veel:
+ 
 ![](https://imgs.xkcd.com/comics/git.png)
 
 lõputu peavalu koduse LAMP serveri koos vajaliku tarjvaraga üles seadmisega, Port-Forwarding paika panemisega, Javascripti värskendamisega, et see viitaks uuele loodud failile. 
