@@ -3,28 +3,12 @@ Welcome to the html_projekt wiki!
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
 Lehe eesmärk on tutvustada programmeerimise aines loodud projekti/tööriist, selle tööd ja selle tegijaid.
 
-
+## Kuidas demo töötab?
+Sisestades oma Moodle kasutajanime ja parooli veebilehe form field-i ja vajutades "Login" teeb JavaScript Ajax POST request-i ning edastab väärtused PHP scriptile, mis käivitab serveril Pythonis kirjutatud executable-i. See loob Moodles olevate kasutaja hinnete põhjal graafiku .png formaadis. Kui Ajax-i request sai edukalt täidetud, siis väljastab javascript vastloodud graafiku veebilehel.
 
 ## Kes on tiimiliikmed?
 Konstantin Maier, 
 Hain Luud
-
-
-
-## Milline on tiimisisene tööjaotus?
-Töö jagada osadeks vastavalt tavalise veebilehe osade järgi:
-1. Heading(navigatsiooni riba jne.)
-2. Content ehk sisu
-3. Footer(Lehe alumine osa, tavaliselt tutvustab korduvat või lisa infot)
-
-Kogunisti koosneb kolmest lehest:
-1. Vaheleht1
-     Tutvustab inimesi, kes töötasid projekti kallal.
-2. Pealeht
-     Näitab, mis on projekti põhimõte. Kuidas see tööriist aitab teistel oma tööd paremini teha.
-3. Vaheleth2
-     Näitab projekti tööd.
-
 
 ## Millised raskused esinesid? Mida õppisite?
 Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
@@ -32,7 +16,9 @@ Konstantin : ![](https://media.giphy.com/media/yYSSBtDgbbRzq/giphy.gif)
 Hain: Sama mis temal. Lisaks on olnud probleeme ja palju segadust Git-iga 
 ![](https://imgs.xkcd.com/comics/git.png)
 
-## Millised raskused esinesid? Mida õppisite? VOL2 
+Lisaks veel lõputu peavalu koduse LAMP serveri koos vajaliku tarjvaraga üles seadmisega, Port-Forwarding paika panemisega, Javascripti värskendamisega, et see viitaks uuele loodud failile. 
+
+## Millised raskused esinesid? Mida õppisite? (esialgse projekti jooksul, kuni 7 detsember 2018) 
 🌈 Probleem: 
 Integreerida püütoni projekt(Üldine teema: WEBSCRAPING, Põhimõte: Võtab moodle hinnete andmed ja näitab matplotlib graafikuna)
 
@@ -57,14 +43,16 @@ Luua püütoni projektis EXE tüüpi fail, mida oleks võimalik käivitada kooli
 
 Konstantin:
 1. Mida peaks tegema enne exe failide loomist linux masinate jaoks
-2. Tuletasin meelde veits linuxi kasutamist
+2. Tuletasin meelde linuxi kasutamist
 
 Hain:
-1. Linux OP süsteemide install
-2. Linuxitele Pythoni kõrgema versiooni paigaldamine, kui see OP süsteem algupärast toetab.
-3. Praktika Terminali ja PuTTY kasutuses
+1. Linux OP süsteemidel install
+2. Praktika Terminali ja PuTTY kasutuses
 3. Pythoni koodi convertimine nii .exe kui ka .bin failiks. 
-4. Algupärane HTML ja CSS
+4. Kogemused HTML-i, CSS-i, PHP-i, JavaScript-i ja Pythoniga
+5. Koduse LAMP serveri paigaldamine
+6. Port Forwarding
+7. Git kasutamine
 
 
 
