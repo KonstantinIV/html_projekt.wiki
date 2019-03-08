@@ -5,6 +5,7 @@ Lehe eesmärk on tutvustada programmeerimise aines loodud projekti/tööriist, s
 
 ## Kuidas demo töötab?
 Sisestades oma Moodle kasutajanime ja parooli veebilehe form field-i ja vajutades "Login" teeb JavaScript Ajax POST request-i ning edastab väärtused PHP scriptile, mis käivitab serveril Pythonis kirjutatud executable-i. See loob Moodles olevate kasutaja hinnete põhjal graafiku .png formaadis. Kui Ajax-i request sai edukalt täidetud, siis väljastab javascript vastloodud graafiku veebilehel.
+Pythonis kirjutatud programm pärineb (siit)[https://github.com/HainLuud/MoodleHinnetePlot].
 
 ## Kes on tiimiliikmed?
 Konstantin Maier, 
